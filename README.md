@@ -43,7 +43,7 @@
 
 ---
 
-<h4>Full-Stack Developer with 4+ years of continuous experience since 2022. 20+ systems and applications shipped to production — including apps published on Google Play and App Store, and open source projects with 100,000+ active queries. Specialized in Laravel, Next.js, Flutter, and .NET, with a strong focus on REST APIs, CI/CD, scalability, and security. Proven track record leading agile teams and translating business needs into robust technical solutions.</h4>
+<h4>Full-Stack Developer with 5+ years of continuous experience since 2022. 20+ systems and applications shipped to production — including apps published on Google Play and App Store, and open source projects with 100,000+ active queries. Specialized in Laravel, Next.js, Flutter, and .NET, with a strong focus on REST APIs, CI/CD, scalability, and security. Proven track record leading agile teams and translating business needs into robust technical solutions.</h4>
 
 ---
 
