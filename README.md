@@ -3,243 +3,80 @@
   If you do, don't forget to leave a star ⭐!
 -->
 
-<p align="right">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=aleff-eco.aleff-eco" alt="visitors" />
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+  <img src="assets/hero-light.svg" width="100%" alt="Aleff Espinosa. Software architect and DevOps on AWS. Tech Lead at UNINNOVA." />
+</picture>
 </p>
 
-<br/>
+I design, ship and run software on AWS. Today I lead development and cloud for a university with thousands of students. Along the way: **30+ projects delivered**, **5 apps** on the App Store and Google Play, and an open API that served **100K+ queries in its first week**.
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="name-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="name.svg" />
-    <img src="name.svg" alt="Aleff Espinosa Córdova" />
-  </picture>
-</div>
+I'm based in Tuxtla Gutiérrez, Mexico, and work remotely. Available for consulting, senior roles and open source collaboration.
 
-<div align="center">
+<p>
+  <a href="https://www.devaleff.com/en"><img src="assets/btn-portfolio.svg" height="50" alt="Visit my portfolio" /></a>
+  <a href="https://www.devaleff.com/cv/aleff-espinosa-cv-en.pdf"><img src="assets/btn-resume.svg" height="50" alt="Read my résumé" /></a>
+  <a href="https://www.linkedin.com/in/aleff-espinosa-cordova/"><img src="assets/btn-linkedin.svg" height="50" alt="LinkedIn" /></a>
+  <a href="mailto:dev.aleffec@gmail.com"><img src="assets/btn-email.svg" height="50" alt="Email me" /></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=18&duration=3200&pause=2600&color=7d8590&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+%C2%B7+Tech+Lead;Laravel+%C2%B7+Next.js+%C2%B7+Flutter+%C2%B7+.NET;20%2B+systems+shipped+to+production." />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=18&duration=3200&pause=2600&color=57606a&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+%C2%B7+Tech+Lead;Laravel+%C2%B7+Next.js+%C2%B7+Flutter+%C2%B7+.NET;20%2B+systems+shipped+to+production." />
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=18&duration=3200&pause=2600&color=7d8590&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+%C2%B7+Tech+Lead;Laravel+%C2%B7+Next.js+%C2%B7+Flutter+%C2%B7+.NET;20%2B+systems+shipped+to+production." alt="Typing SVG" />
-</picture>
+## Projects
 
-<br/><br/>
+<p align="center">
+  <a href="https://github.com/aleff-eco/luseia"><img src="assets/project-luse.svg" width="410" alt="LUSE, open source: Claude Code and Codex usage in the Linux panel and the Windows tray. Python, Rust, Tauri." /></a>
+  <a href="https://github.com/aleff-eco/mexico-api"><img src="assets/project-mexicoapi.svg" width="410" alt="México API, open source: postal and geographic data for all of Mexico. Node.js, Express, SQLite." /></a>
+  <a href="https://www.devaleff.com/en#proyectos"><img src="assets/project-appinnova.svg" width="410" alt="APPinnova: UNINNOVA's institutional app with schedule, grades, account balance and notices. Flutter, Dart, iOS, Android." /></a>
+  <a href="https://www.devaleff.com/en#proyectos"><img src="assets/project-expociencias.svg" width="410" alt="ExpoCiencias: live judging for science fairs with offline scoring, rankings and awards ceremony. Laravel, MySQL, Tailwind CSS, PWA." /></a>
+</p>
 
-<p>Available for consulting, senior roles & open source collaboration</p>
+Also in production: [FLDCH](https://fldch.edu.mx/), [INEF](https://inef.edu.mx/), [REICHSTAG](https://reichstag.com.mx/), [Rufino Tamayo](https://www.rufinotamayo.edu.mx/) and [Wax Revolution](https://waxrevolution.com/). The code of [my portfolio](https://github.com/aleff-eco/portfolio) is open too.
 
-<br/>
+## Security fixed at the root, with zero downtime
 
-<a href="mailto:dev.aleffec@gmail.com"><img src="btn-email.svg" height="48" alt="Email" /></a>
-&ensp;
-<a href="https://www.linkedin.com/in/aleff-espinosa-cordova/"><img src="btn-linkedin.svg" height="48" alt="LinkedIn" /></a>
-&ensp;
-<a href="https://devaleff.com"><img src="btn-portfolio.svg" height="48" alt="Portfolio" /></a>
+While building the APIs for a private university's mobile app, I audited its systems and found vulnerabilities an attacker could exploit. I built a staging environment, fixed every issue at the root and automated testing and deployments.
 
-</div>
+It took **under a month**, the server was down for **0 seconds**, and the AWS bill dropped by **nearly 50%**.
 
-<br/>
+## Career
 
----
+| When | Where | What I did |
+| :--- | :--- | :--- |
+| 2026 to today | **UNINNOVA**<br/>Tech Lead, Cloud & DevOps | 4 new internal projects, a staging environment that mirrors production and automated deployments for 3 applications |
+| 2023 to 2026 | **Independent**<br/>Full-Stack & DevOps | 25+ projects with Laravel and REST APIs on AWS, every deadline met |
+| 2024 to 2025 | **CYBAC TI**<br/>Tech lead | 2 Scrum teams, 9 web systems with Laravel and .NET, no critical production incidents |
+| 2022 to 2024 | **WAX Revolution**<br/>Full-Stack | Products module from 400 to 150 ms, on a platform used daily across 4 branches |
 
-<h4>Full-Stack Developer with 5+ years of continuous experience since 2022. 20+ systems and applications shipped to production — including apps published on Google Play and App Store, and open source projects with 100,000+ active queries. Specialized in Laravel, Next.js, Flutter, and .NET, with a strong focus on REST APIs, CI/CD, scalability, and security. Proven track record leading agile teams and translating business needs into robust technical solutions.</h4>
+## Stack
 
----
+<p align="center">
+  <img src="assets/stack-cloud.svg" width="410" alt="Cloud and DevOps: AWS, GitHub Actions, Docker, Nginx, Cloudflare, Linux, Git, GitLab" />
+  <img src="assets/stack-backend.svg" width="410" alt="Backend: Laravel, Livewire, PHP, .NET, FastAPI, Python, Node.js, Go" />
+  <img src="assets/stack-frontend.svg" width="410" alt="Web and mobile: Next.js, React, Flutter, React Native, JavaScript, TypeScript, Tailwind CSS, Bootstrap" />
+  <img src="assets/stack-data.svg" width="410" alt="Data and security: MySQL, PostgreSQL, SQLite, REST APIs, OpenAPI, SSO, Hardening, CVE analysis" />
+</p>
 
-### Stack
+## Certifications
 
-<br/>
+<p align="center">
+  <a href="https://www.credly.com/users/aleff-espinosa-cordova.c2ee6eef/badges">
+    <img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" height="96" alt="AWS Academy Cloud Foundations" title="AWS Academy Cloud Foundations" />
+    <img src="https://images.credly.com/images/07e7ba52-aea4-431f-ba2d-a4113efd1d5a/blob" height="96" alt="AWS Academy Cloud Operations" title="AWS Academy Cloud Operations" />
+    <img src="https://images.credly.com/images/7f7ea828-a10d-44f8-8baa-58a9c1af7671/blob" height="96" alt="AWS Academy Cloud Security Foundations" title="AWS Academy Cloud Security Foundations" />
+    <img src="https://images.credly.com/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" height="96" alt="Introduction to Cybersecurity" title="Introduction to Cybersecurity" />
+    <img src="https://images.credly.com/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" height="96" alt="Endpoint Security" title="Endpoint Security" />
+    <img src="https://images.credly.com/images/5d5ac32b-d239-42b8-9665-8a921dc3ab47/image.png" height="96" alt="Cyber Threat Management" title="Cyber Threat Management" />
+    <img src="https://images.credly.com/images/77b1ea15-6287-4d97-8ecd-c5afa2d137ea/image.png" height="96" alt="English for IT 1" title="English for IT 1" />
+  </a>
+</p>
 
-<sub><b>Backend</b></sub>
-
-<table>
-  <tr>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=laravel" height="32" alt="Laravel" /><br/><sub>Laravel</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://img.shields.io/badge/Livewire-4e56a6?style=flat-square&logo=livewire&logoColor=white&labelColor=4e56a6" height="28" alt="Livewire" /><br/><sub>Livewire</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=dotnet" height="32" alt=".NET" /><br/><sub>.NET</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=php" height="32" alt="PHP" /><br/><sub>PHP</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=cs" height="32" alt="C#" /><br/><sub>C#</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=express" height="32" alt="Express.js" /><br/><sub>Express.js</sub></div>
-    </td>
-  </tr>
-</table>
+In progress: AWS Solutions Architect Associate and AWS DevOps Engineer Professional.
 
 <br/>
-
-<sub><b>Frontend</b></sub>
-
-<table>
-  <tr>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=nextjs" height="32" alt="Next.js" /><br/><sub>Next.js</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=react" height="32" alt="React" /><br/><sub>React</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=ts" height="32" alt="TypeScript" /><br/><sub>TypeScript</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=tailwind" height="32" alt="Tailwind CSS" /><br/><sub>Tailwind CSS</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=alpinejs" height="32" alt="Alpine.js" /><br/><sub>Alpine.js</sub></div>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<sub><b>Mobile</b></sub>
-
-<table>
-  <tr>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=flutter" height="32" alt="Flutter" /><br/><sub>Flutter</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=dart" height="32" alt="Dart" /><br/><sub>Dart</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=react" height="32" alt="React Native" /><br/><sub>React Native</sub></div>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<sub><b>Databases</b></sub>
-
-<table>
-  <tr>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=mysql" height="32" alt="MySQL" /><br/><sub>MySQL</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=postgres" height="32" alt="PostgreSQL" /><br/><sub>PostgreSQL</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=sqlite" height="32" alt="SQLite" /><br/><sub>SQLite</sub></div>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<sub><b>Cloud & DevOps</b></sub>
-
-<table>
-  <tr>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=aws" height="32" alt="AWS" /><br/><sub>AWS</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=docker" height="32" alt="Docker" /><br/><sub>Docker</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=githubactions" height="32" alt="GitHub Actions" /><br/><sub>GitHub Actions</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=linux" height="32" alt="Linux" /><br/><sub>Linux</sub></div>
-    </td>
-    <td align="center" width="110">
-      <div align="center"><img src="https://skillicons.dev/icons?i=nodejs" height="32" alt="Node.js" /><br/><sub>Node.js</sub></div>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
----
-
-### Certifications
-
-<div align="center">
-
-<a href="https://www.credly.com/users/aleff-espinosa-cordova.c2ee6eef/badges" target="_blank">
-  <img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" height="100" alt="AWS Cloud Foundations" title="AWS Academy Cloud Foundations" />
-  &nbsp;
-  <img src="https://images.credly.com/images/07e7ba52-aea4-431f-ba2d-a4113efd1d5a/blob" height="100" alt="AWS Cloud Operations" title="AWS Academy Cloud Operations" />
-  &nbsp;
-  <img src="https://images.credly.com/images/7f7ea828-a10d-44f8-8baa-58a9c1af7671/blob" height="100" alt="AWS Cloud Security" title="AWS Academy Cloud Security Foundations" />
-  &nbsp;
-  <img src="https://images.credly.com/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" height="100" alt="Intro to Cybersecurity" title="Introduction to Cybersecurity" />
-  &nbsp;
-  <img src="https://images.credly.com/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" height="100" alt="Endpoint Security" title="Endpoint Security" />
-  &nbsp;
-  <img src="https://images.credly.com/images/5d5ac32b-d239-42b8-9665-8a921dc3ab47/image.png" height="100" alt="Cyber Threat Management" title="Cyber Threat Management" />
-  &nbsp;
-  <img src="https://images.credly.com/images/77b1ea15-6287-4d97-8ecd-c5afa2d137ea/image.png" height="100" alt="English for IT 1" title="English for IT 1" />
-</a>
-
-</div>
-
-<br/>
-
----
-
-### Stats
-
-<div align="center">
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aleff-eco&theme=default" alt="Contribution Graph" />
-
-<br/><br/>
-
----
-
-### Featured projects
-
-<div align="center">
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/aleff-eco/mexico-api">mexico-api</a></h4>
-      <p>Ultralight REST API for Mexican postal & geographic data. 100,000+ queries in the first week · ~20,000 weekly active.</p>
-      <p>
-        <img src="https://img.shields.io/github/stars/aleff-eco/mexico-api?style=flat-square&color=263a92&labelColor=21262d" />
-        &nbsp;
-        <img src="https://img.shields.io/github/forks/aleff-eco/mexico-api?style=flat-square&color=263a92&labelColor=21262d" />
-        &nbsp;
-        <img src="https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&logo=nodedotjs&logoColor=white&labelColor=21262d" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/aleff-eco/portfolio">portfolio</a></h4>
-      <p>Open-source personal portfolio site — live at <a href="https://devaleff.com">devaleff.com</a>.</p>
-      <p>
-        <img src="https://img.shields.io/github/stars/aleff-eco/portfolio?style=flat-square&color=263a92&labelColor=21262d" />
-        &nbsp;
-        <img src="https://img.shields.io/badge/Next.js-TypeScript-000000?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=21262d" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aleff-eco/aleff-eco/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aleff-eco/aleff-eco/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/aleff-eco/aleff-eco/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" />
+  <img src="https://raw.githubusercontent.com/aleff-eco/aleff-eco/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake" />
 </picture>
-
-</div>
-
